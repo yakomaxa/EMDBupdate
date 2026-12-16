@@ -1,236 +1,358 @@
-EMD-100198	CMG-Ctf4-Pol Epsilon-Nucleosome complex (State V)	Willhoft O, Costa A	REL	2026-12-09
-EMD-100284	Cryo-electron tomogram of Phaeodactylum tricornutum mitochondria	Melnik M, Waltz F	REL	2026-12-09
-EMD-100285	Cryo-electron tomogram of Gephyrocapsa huxleyi mitochondria	Melnik M, Waltz F	REL	2026-12-09
-EMD-100292	CMG-Ctf4-Mrc1-Tof1-Csm3-Nucleosome complex (MCM2-7 6-2-3-5 grip)	Cvetkovic MA, Willhoft O, Costa A	REL	2026-12-09
-EMD-100293	Subtomogram average of the Phaeodactylum tricornutum mitoribosome - consensus reconstruction	Melnik M, Waltz F	REL	2026-12-09
-EMD-100294	Subtomogram average of the Phaeodactylum tricornutum mitoribosome - LSU focus	Melnik M, Waltz F	REL	2026-12-09
-EMD-100296	Subtomogram average of the Phaeodactylum tricornutum mitoribosome - dimer hibernating class	Melnik M, Waltz F	REL	2026-12-09
-EMD-100298	Subtomogram average of Phaeodactylum tricornutum HSP60	Melnik M, Waltz F	REL	2026-12-09
-EMD-100299	Subtomogram average of Phaeodactylum tricornutum pyruvate dehydrogenase (PDH)	Melnik M, Waltz F	REL	2026-12-09
-EMD-100300	CMG-Mrc1-Tof1-Csm3-Ctf4 - Mcm3-7-4-6 ATPase grip on DNA	Willhoft O, Cvetkovic MA, Costa A	REL	2026-12-09
-EMD-100341	CMG-Mrc1-Tof1-Csm3-Ctf4-Nucleosome complex - State III	Cvetkovic MA, Willhoft O, Costa A	REL	2026-12-09
-EMD-100342	CMG-Mrc1-Tof1-Csm3-Ctf4-Nucleosome complex - State IV	Cvetkovic MA, Willhoft O, Costa A	REL	2026-12-09
-EMD-100351	Hodgkinia large ribosomal subunit	Fernandez IS, Warren JM, Nwachukwu J, Williams D, Gonzalez A, Spencer N, McCutcheon JP	REL	2026-12-09
-EMD-100464	Subtomogram average of Phaeodactylum tricornutum ATP synthase dimer - unfocused	Melnik M, Waltz F	REL	2026-12-09
-EMD-100465	Subtomogram average of Phaeodactylum tricornutum ATP synthase - C2 stalk focused reconstruction	Melnik M, Waltz F	REL	2026-12-09
-EMD-100467	Subtomogram average of Phaeodactylum tricornutum ATP synthase - State 2	Melnik M, Waltz F	REL	2026-12-09
-EMD-100468	Subtomogram average of Phaeodactylum tricornutum ATP synthase - State 3a	Melnik M, Waltz F	REL	2026-12-09
-EMD-100469	Subtomogram average of Phaeodactylum tricornutum ATP synthase - State 3b	Melnik M, Waltz F	REL	2026-12-09
-EMD-100475	Subtomogram average of Phaeodactylum tricornutum ATP synthase - oxphosome class	Melnik M, Waltz F	REL	2026-12-09
-EMD-100476	Subtomogram average of Phaeodactylum tricornutum ATP synthase - non-oxphosome, non-tip class	Melnik M, Waltz F	REL	2026-12-09
-EMD-100623	Subtomogram average of the Phaeodactylum tricornutum oxphosome - composite map	Melnik M, Waltz F	REL	2026-12-09
-EMD-100851	Human IgM-Fc tetramer	Ling WL, Effantin G	REL	2026-12-09
-EMD-100856	Cryo-EM structure of the S135C mutant of the portal protein from Geobacillus phage GBSV1	Fuller A, Chong PJ, Chechik M, Ashworth M, Jenkins HT, Greive SJ, Antson AA	REL	2026-12-09
-EMD-100934	Pol I aurein 1.2, left handed	Ragonis-Bachar P, Strati F, Gustavsson E, Khokhlov A, Barnea E, Rayan B, Upchr A, Landau M, Banerjee S	REL	2026-12-09
-EMD-54368	Vaccinia C16 bound to PHD2 and Ku70/Ku80	Rivera-Calzada A, Llorca O	REL	2026-12-09
-EMD-57022	Cryo-EM structure of respiratory complex I Y277A (NuoCD) variant of E.coli	Weiss M, Hentschel J, Wohlwend D, Friedrich T	REL	2026-12-09
-EMD-57024	Focus map of the membrane arm of E. coli complex I variant Y277A(NuoCD), used for creation of the composite map	Weiss M, Hentschel J, Wohlwend D, Friedrich T	REL	2026-12-09
-EMD-57031	Cryo-EM structure of E.coli complex I variant H228A/Y277A(NuoCD)	Hentschel J, Wohlwend D, Friedrich T	REL	2026-12-09
-EMD-57352	Cryo-EM structure of the BCRII complex - BamBC protomer local refined map	Kumar A, Schuller JM, Boll M	REL	2026-12-09
-EMD-57353	Cryo-EM structure of the BCRII complex - BamGHIF Arm 1 State 1 local refined map	Kumar A, Schuller JM, Boll M	REL	2026-12-09
-EMD-57632	Dynein-Dynactin-BICD2 complex - HBS1	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57633	Dynein-Dynactin-BICD2 complex - HBS2-HBS3	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57637	Dynein-Dynactin-RAB11FIP3 complex - HBS1	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57638	Dynein-Dynactin-RAB11FIP3 complex - HBS2/3, Actin interaction	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57639	Dynein-Dynactin-RAB11FIP3 complex - pointed end - class 1	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57641	Dynein-Dynactin-RAB11FIP3 complex - pointed end and actin - class 2	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57647	Dynein-Dynactin-NIN complex - HBS1	d'Amico EA, Michalski L, Carter AP	REL	2026-12-09
-EMD-57648	Dynein-Dynactin-NIN complex - pointed end	d'Amico EA, Michalski L, Carter AP	REL	2026-12-09
-EMD-57650	Dynein-Dynactin-TRAK1 complex - CC1 box	d'Amico EA, Chaaban S, Carter AP	REL	2026-12-09
-EMD-57651	Dynein-Dynactin-TRAK1 complex - consensus	d'Amico EA, Chaaban S, Carter AP	REL	2026-12-09
-EMD-57659	Dynein-Dynactin-TRAK1 complex - pointed end class 1	d'Amico EA, Chaaban S, Carter AP	REL	2026-12-09
-EMD-57660	Dynein-Dynactin-TRAK1 complex - pointed end class 2	d'Amico EA, Chaaban S, Carter AP	REL	2026-12-09
-EMD-57661	Dynein-Dynactin-TRAK1 complex - HBS1	d'Amico EA, Chaaban S, Carter AP	REL	2026-12-09
-EMD-57664	Dynein-Dynactin-HOOK3 complex - Pointed end	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57671	Dynein-Dynactin-HOOK3 complex - HBS1 interaction between HOOK3-B and dynein-A1	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57688	Dynein-Dynactin-BICD2 complex - consensus	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57689	Dynein-Dynactin-BICD2 complex - pointed end	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57724	Dynein-Dynactin-HOOK3 complex - composite	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-58197	Sarkosyl-extracted AppNL-F Abeta42 type IIb fibril structure	Thacker D, Wilkinson M, Sutton F, Machin JM, Taylor AIP, Fatima N, Frank RAW, Kwok JCF, Ranson NA, Radford SER	REL	2026-12-09
-EMD-58268	Structure of the human MCM2-6-4-7 tetramer in conformation 1	Roske JJ, Pelliciari S, Yeeles JTP, Deegan T	REL	2026-12-09
-EMD-58269	Structure of the human MCM2-6-4-7 tetramer in conformation 2	Roske JJ, Pelliciari S, Yeeles JTP, Deegan T	REL	2026-12-09
-EMD-58271	Structure of Human MCM binding protein MCMBP bound to MCM2-6-4-7-3	Roske JJ, Pelliciari S, Yeeles JTP, Deegan T	REL	2026-12-09
-EMD-58272	Consensus refinement of Human MCM binding protein MCMBP bound to MCM2-6-4-7-3	Pelliciari S, Roske JJ, Yeeles JTP, Deegan TD	REL	2026-12-09
-EMD-58273	Focus refinement of human MCMBP and MCM3 bound to MCM2-6-4-7	Pelliciari S, Roske JJ, Yeeles JTP, Deegan T	REL	2026-12-09
-EMD-58672	Cryo-EM map of yeast HDAC/Sin3L complex from Rxt3-TAP with extended densities in Lobe I	Van de Veire J, Shewakramani NR, Olivet J, Das K	REL	2026-12-09
-EMD-59197	80S rabbit ribosome stalled at the +1 frameshifting site of human antizyme 2 mRNA	Bothe A, Bhatt PR, Scaiola A, Boehringer D, Leibundgut M, Ban N	REL	2026-12-09
-EMD-59262	Cryo EM structure of the Spike glycoprotein of the Mebus Bovine coronavirus	Tzarum N, Tarabih H, Kalisman Y, Zalk R, Shahar A	REL	2026-12-09
-EMD-59668	YicC complex with MicA	Katsuya Gaviria K, Paris G, Luisi B	REL	2026-12-09
-EMD-64850	Influenza A(H5N6)virus polymerase symmetric dimer in pre-elongation state with bound vRNA promoter	Wang AJ, Liao M	REL	2026-12-09
-EMD-67268	Equine spleen apoferritin prepared on holey carbon grid	Gao Z, Ma L, Ma J, Li M, Lu Y	REL	2026-12-09
-EMD-67275	Equine spleen apoferritin prepared on graphene grid	Gao Z, Ma L, Ma J, Li M, Lu Y	REL	2026-12-09
-EMD-67312	GABAB hetero_tetramer apo state	Shen CS, Liu JF	REL	2026-12-09
-EMD-67323	Focused map-CUL2part-RBX. Complex of CUL2-RBX1-EloB-EloC-ZER1-E7	Li Z, Lv Y	REL	2026-12-09
-EMD-67324	Focused map-CUL2 scaffold. Complex of CUL2-RBX1-EloB-EloC-ZER1-E7	Li Z, Lv Y	REL	2026-12-09
-EMD-67331	Equine spleen apoferritin prepared in liposomes	Gao Z, Ma L, Ma J, Li M, Lu Y	REL	2026-12-09
-EMD-67375	Cryo-EM structure of the ATP-bound closing transporter Rv0194	Sun H, Wang WY, Wang CD	REL	2026-12-09
-EMD-67377	cryo-EM structure of activity improved formolase BFD variant Q8	Yize J, Weidong L, Leilei Z	REL	2026-12-09
-EMD-67378	Structure of human sodium-dependent multivitamin transporter (SMVT) complexed with butyrate in occluded conformation	Zhu C, Dai Z, Liang L	REL	2026-12-09
-EMD-67379	Consensus map. Complex of CUL2-RBX1-EloB-EloC-ZER1-E7	Li Z, Lv Y	REL	2026-12-09
-EMD-67443	complex of PD-L1/IB101 and Legobody	Dang B, Fan Q, Li T	REL	2026-12-09
-EMD-67553	PNPase-Apo	Ye-Jun P	REL	2026-12-09
-EMD-67554	PNPase with endogenous RNA	Ye-Jun P	REL	2026-12-09
-EMD-67797	Structure of human vesicular GABA/glycine transporter (VGAT/VIAAT) determined from protein purified under phosphate conditions	Zhao Y, Hao K	REL	2026-12-09
-EMD-67798	Cryo-EM structure of human vesicular inhibitory amino acid transporter in complex with substrate glycine	Zhao Y, Hao K	REL	2026-12-09
-EMD-67799	human vesicular inhibitory amino acid transporter in complex with substrate GABA	Zhao Y, Hao K	REL	2026-12-09
-EMD-67826	structure of the human vesicular inhibitory amino acid transporter in the substrate-free state	Zhao Y, Hao K	REL	2026-12-09
-EMD-69437	Cryo-EM structure of the NADPH-bound ClbB's polyketide synthase module involved in the colibactin biosynthesis	Kim J, Kang JY	REL	2026-12-09
-EMD-69442	Cryo-EM structure of the apo-ClbB's polyketide synthase module involved in the colibactin biosynthesis	Kim J, Kang JY	REL	2026-12-09
-EMD-74094	IT4VAR20 CIDRa1.1 in complex with F5 and B43	Raghavan SSR, Ward AB	REL	2026-12-09
-EMD-76063	Cryo-EM structure of tubulin bound to a CLASP-TOG	Fung HYJ, Bonventre E, Chen Z, Rice LM	REL	2026-12-09
-EMD-76218	Map of HCV IRES initiation complex at the AUG start codon - eIF5 absent	Chan MC, McGuire SF, Lapointe CP, Campbell MG	REL	2026-12-09
-EMD-76220	Map of HCV IRES initiation complex at the UUG start codon - eIF5 absent	Chan MC, McGuire SF, Lapointe CP, Campbell MG	REL	2026-12-09
-EMD-76221	Map of HCV IRES initiation complex at the UUG start codon bound by human eIF5 - committed state	Chan MC, McGuire SF, Lapointe CP, Campbell MG	REL	2026-12-09
-EMD-76222	Map of HCV IRES initiation complex at the UUG start codon bound by human eIF5 - standby state	Chan MC, McGuire SF, Lapointe CP, Campbell MG	REL	2026-12-09
-EMD-77200	GluA1-y7-CNIH in the desensitized state (TMD only)	Yen LY, Sobolevsky AI, Newton TP, Gangwar SP	REL	2026-12-09
-EMD-77201	GluA1-y7-CNIH in the desensitized state (LBD only)	Yen LY, Sobolevsky AI, Newton TP, Gangwar SP	REL	2026-12-09
-EMD-77203	GluA1-y7-CNIH1 in the inactive state (LBD-TMD composite)	Yen LY, Sobolevksy AI, Newton TP, Gangwar SP	REL	2026-12-09
-EMD-77204	GluA1-y7-CNIH in the inactive state (LBD-TMD consensus refinement)	Yen LY, Sobolevsky AI, Newton TP, Gangwar SP	REL	2026-12-09
-EMD-77205	GluA1-y7-CNIH in the inactive state (LBD only)	Yen LY, Sobolevsky AI, Newton TP, Gangwar SP	REL	2026-12-09
-EMD-77206	GluA1-y7-CNIH in the inactive state (TMD only)	Yen LY, Sobolevsky AI, Newton TP, Gangwar SP	REL	2026-12-09
-EMD-81134	Cryo-EM structure of EAV DMV pore complex	Zhang W, Yang T, Yu X, Ni T	REL	2026-12-09
-EMD-81413	Subtomogram-averaged cryo-ET structure of the EAV DMV pore complex	Zhang W, Yang T, Yu X, Ni T	REL	2026-12-09
-EMD-81698	Refined structure of human Frizzled5 by fiducial-assisted cryo-EM and focused RBMC	Tsutsumi N	REL	2026-12-09
-EMD-82479	In situ subtomogram average of the EAV DMV pore complex in infected cells	Zhang W, Yang T, Yu X, Ni T	REL	2026-12-09
-EMD-84914	Structure of damaged 30S cleaved by CdiA-CT	Tian Y, Zhou Q, Yu T, Zeng F	REL	2026-12-09
-EMD-84915	Structure of damaged 30S cleaved by CdiA-CT	Tian Y, Zhou Q, Yu T, Zeng F	REL	2026-12-09
-EMD-84916	Structure of damaged 30S cleaved by CdiA-CT	Tian Y, Zhou Q, Yu T, Zeng F	REL	2026-12-09
-EMD-84917	Structure of damaged 30S cleaved by CdiA-CT	Tian Y, Zhou Q, Yu T, Zeng F	REL	2026-12-09
-EMD-90221	Cryo-EM structure of the vault particle formed by bacteriophage major vault protein (L05) - consensus map, D16	Athukoralage JS, Yoon PH, Shanehsazzadeh A, Kauderer-Abrams E, Perry NT, Durrant MG	REL	2026-12-09
-EMD-90235	Cryo-EM structure of the vault particle formed by bacteriophage major vault protein (L05) - composite	Athukoralage JS, Yoon PH, Shanehsazzadeh A, Kauderer-Abrams E, Perry NT, Durrant MG	REL	2026-12-09
-EMD-100225	Mouse PRMT2 in complex with RSF1 (open conformation)	Cura V, Marechal N, Cavarelli J	REL	2026-12-09
-EMD-100243	mouse PRMT2 in complex with SAH	Marechal N, Cura V, Cavarelli J	REL	2026-12-09
-EMD-100244	Nucleosome component of CMG-Ctf4-Pol Epsilon-Nucleosome complex (State V)	Willhoft O, Costa A	REL	2026-12-09
-EMD-100252	Mouse PRMT2 in complex with RSF1 and sinefungin	Cura V, Marechal N, Cavarelli J	REL	2026-12-09
-EMD-100288	Cryo-electron tomogram of Symbiodinium microadriaticum mitochondria	Melnik M, Waltz F	REL	2026-12-09
-EMD-100338	CMG-Mrc1-Tof1-Csm3-Ctf4-DNA consensus structure	Willhoft O, Cvetkovic MA, Costa A	REL	2026-12-09
-EMD-100339	CMG-Mrc1-Tof1-Csm3-Ctf4-nucleosome -State I	Cvetkovic MA, Willhoft O, Costa A	REL	2026-12-09
-EMD-100340	CMG-Mrc1-Tof1-Csm3-Ctf4-Nucleosome complex - State II	Cvetkovic MA, Willhoft O, Costa A	REL	2026-12-09
-EMD-100471	Subtomogram average of Phaeodactylum tricornutum respiratory complex I	Melnik M, Waltz F	REL	2026-12-09
-EMD-100472	Subtomogram average of Phaeodactylum tricornutum respiratory complex III	Melnik M, Waltz F	REL	2026-12-09
-EMD-100473	Subtomogram average of Phaeodactylum tricornutum respiratory complex II	Melnik M, Waltz F	REL	2026-12-09
-EMD-100474	Subtomogram average of Phaeodactylum tricornutum respiratory complex IV	Melnik M, Waltz F	REL	2026-12-09
-EMD-100477	Subtomogram average of the Phaeodactylum tricornutum IBM respirasome	Melnik M, Waltz F	REL	2026-12-09
-EMD-100478	Subtomogram average of the Phaeodactylum tricornutum crista respirasome	Melnik M, Waltz F	REL	2026-12-09
-EMD-100479	Subtomogram average of the Phaeodactylum tricornutum oxphosome - from respirasomes	Melnik M, Waltz F	REL	2026-12-09
-EMD-100480	Subtomogram average of Phaeodactylum tricornutum ATP synthase - tip class	Melnik M, Waltz F	REL	2026-12-09
-EMD-100483	Subtomogram average of Phaeodactylum tricornutum ATP synthase - composite map	Melnik M, Waltz F	REL	2026-12-09
-EMD-100952	Cryo-EM structure of Human Apoferritin at 1.12 Angstrom resolution collected at the Krios 5 at NeCEN - Leiden University	Noteborn WEM, Drougkas P, Renault L, Lamers MH	REL	2026-12-09
-EMD-53920	Cryo-EM structure of the 50S Staphylococcus aureus ribosome in complex with carbamacylide 9	Rivalta A, Yonath A	REL	2026-12-09
-EMD-54369	PHD2/EGLN1 protein bound to Vaccinia C16	Rivera-Calzada A, Llorca O	REL	2026-12-09
-EMD-55087	Cryo-EM structure of the human URI Prefoldin-like Complex	Serna M, Llorca O	REL	2026-12-09
-EMD-55146	Beta-galactosidase in complex with PETG, processed with cryoPARES	Sanchez-Garcia R, Saur M	REL	2026-12-09
-EMD-55241	Beta-galactosidase in complex with L-ribose, processed with cryoPARES	Sanchez-Garcia R, Saur M	REL	2026-12-09
-EMD-55304	PKM2 in complex with Compound 5, processed with cryoPARES	Sanchez-Garcia R, Saur M	REL	2026-12-09
-EMD-55305	PKM2 in complex with Compound 10, processed with cryoPARES	Sanchez-Garcia R, Saur M	REL	2026-12-09
-EMD-55516	PKM2 in apo state	Sanchez-Garcia R, Saur M	REL	2026-12-09
-EMD-55522	Beta-galactosidase in apo state	Sanchez-Garcia R, Saur M	REL	2026-12-09
-EMD-55727	cryo-EM structure of dephosphorylated mTOR complex 2, protomer 2 focused refinement	Hay IM, Anandapadamanaban M, Williams RL	REL	2026-12-09
-EMD-55891	Structure of the CmdABC complex of A. aromatoleum in the turn-over state.	Ruickoldt J, Wendler P	REL	2026-12-09
-EMD-56272	In Situ Subtomogram Average of V-ATPase from C. elegans	Pyle E, Mattei S	REL	2026-12-09
-EMD-56322	In situ Subtomogram Average of Ribosome from C. elegans	Pyle E, Mattei S	REL	2026-12-09
-EMD-56574	FATP2 with adenylate intermediate	Song H, Matsuoka R, Robinson CV	REL	2026-12-09
-EMD-56581	FATP2 with lipofermata	Song H, Matsuoka R, Robinson CV	REL	2026-12-09
-EMD-56647	Cryo-EM structure of Plasmodium falciparum GAPM1/GAPM2/GAPM3 heterotrimer in DDM	Ratkeviciute G, Lau CK	REL	2026-12-09
-EMD-56677	Cryo-EM map of Plasmodium falciparum GAPM1/GAPM2/GAPM3 heterotrimer in GDN	Ratkeviciute G, Lau CK	REL	2026-12-09
-EMD-57349	cryo-EM structure of the BCRII complex - BamED protomer local refined map	Kumar A, Schuller JM, Boll M	REL	2026-12-09
-EMD-57350	Cryo-EM structure of the BCRII complex - BamED dimer local refined map	Kumar A, Schuller JM, Boll M	REL	2026-12-09
-EMD-57351	Cryo-EM structure of the BCRII complex - BamD dimer local refined map	Kumar A, Schuller JM, Boll M	REL	2026-12-09
-EMD-57354	Cryo-EM structure of the BCRII complex - BamED Arm 1 State 1 local refined map	Kumar A, Schuller JM, Boll M	REL	2026-12-09
-EMD-57357	Cryo-EM structure of the BCRII complex - BamGHIF Arm 2 local refined map	Kumar A, Schuller JM, Boll M	REL	2026-12-09
-EMD-57636	Dynein-Dynactin-RAB11FIP3 complex - consensus	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57644	Dynein-Dynactin-NIN complex - consensus	d'Amico EA, Michalski L, Carter AP	REL	2026-12-09
-EMD-57645	Dynein-Dynactin-NIN complex - barbed end	d'Amico EA, Michalski L, Carter AP	REL	2026-12-09
-EMD-57646	Dynein-Dynactin-NIN complex - HBS2-3	d'Amico EA, Michalski L, Carter AP	REL	2026-12-09
-EMD-57649	Dynein-Dynactin-NIN complex - composite	d'Amico EA, Michalski L, Carter AP	REL	2026-12-09
-EMD-57658	Dynein-Dynactin-TRAK1 complex - HBS2-3	d'Amico EA, Chaaban S, Carter AP	REL	2026-12-09
-EMD-57662	Dynein-Dynactin-TRAK1 complex - composite	d'Amico EA, Chaaban S, Carter AP	REL	2026-12-09
-EMD-57716	Dynein-Dynactin-BICD2 complex - one-dynein complex consensus	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57895	Herpes simplex virus 2 delta28-73 glycoprotein C (focus classification) ectodomain in complex with C3b	Rojas Rechy MH, Atanasiu D, Hook LM, Cairns MT, Saw WT, Cahill A, Guo Z, Calabrese AN, Ranson NA, Friedman HM, Cohen GH, Fontana J	REL	2026-12-09
-EMD-58344	TRPML1 in complex with compound T1, processed with cryoPARES	Sanchez-Garcia R, Saur M	REL	2026-12-09
-EMD-58572	Raw. tomogram (#37) of isolated chloroplast from aba1-6 Arabidopsis thaliana plants containing gyrobody membranes	Wietrzynski W, Le Blanc F, Engel BD	REL	2026-12-09
-EMD-58902	Vaccinia C16 C-terminal domains bound to Ku70/80	Rivera-Calzada A, Llorca O	REL	2026-12-09
-EMD-59057	Structure of apo avian H5N1 influenza A polymerase heterotrimer in complex with WSN NEP (core).	Chen K, Rep A, Wang F, Staller E, Carrique L, Grimes JM, Fodor E	REL	2026-12-09
-EMD-59259	Cryo EM structure of the Spike glycoprotein of the ISR2182 Bovine coronavirus	Tzarum N, Tarabih H, Kalisman Y, Zalk R, Shahar A	REL	2026-12-09
-EMD-59285	Cryo EM structure of the Spike glycoprotein of the BRCV2014 Bovine coronavirus	Tzarum N, Tarabih H, Kalisman Y, Zalk R, Shahar A	REL	2026-12-09
-EMD-59670	BCRII complex full assembly consensus map for the core region	Kumar A, Schuller JM, Boll M	REL	2026-12-09
-EMD-59678	BCRII complex State-1 consensus map	Kumar A, Schuller JM, Boll M	REL	2026-12-09
-EMD-59699	BamGHIF Arm 2 consensus map	Kumar A, Schuller JM, Boll M	REL	2026-12-09
-EMD-59971	Structural characterization for substrate recognition by PRMT2	Cura V, Marechal N, Cavarelli J	REL	2026-12-09
-EMD-67326	E.amu APN in complex with RU15-1 RBD (focused reconstruction)	Zhu Q	REL	2026-12-09
-EMD-67343	Focused map-ZER1-E7-EloB-EloC. Complex of CUL2-RBX1-EloB-EloC-ZER1-E7	Li Z, Lv Y	REL	2026-12-09
-EMD-67372	heptameric helicase DnaB in complex with ANP, closed constrict form	Wang CC	REL	2026-12-09
-EMD-67373	octameric helicase DnaB in complex with ANP, closed constrict form	Wang CC	REL	2026-12-09
-EMD-67376	Cryo-EM structure of the ATP-bound opening transporter Rv0194	Sun H, Wang WY, Wang CD	REL	2026-12-09
-EMD-67381	DnaB in complex with ANP, constrict form CII	Wang CC	REL	2026-12-09
-EMD-67399	local structure of FKBP51-PINK1 complex	Xu HQ, Xue JR, Zhang YF, Guo J, Duan JN, Zhang WD, Sui SF, Qin XH, Liu Z, Mi LZ	REL	2026-12-09
-EMD-67522	Focused map-ZER1-E7. Complex of CUL2-RBX1-EloB-EloC-ZER1-E7	Li Z, Lv Y	REL	2026-12-09
-EMD-67543	FOM-treated VACV D13	Jang YT, Jin SB, Kim SM, Hyun JK	REL	2026-12-09
-EMD-67572	DnaB heptamer in complex with ANP, open constrict form, CIII form	Wang CC	REL	2026-12-09
-EMD-67582	CryoEM structure of CUL2-RBX1-EloB-EloC-ZER1-E7 in the extended state	Li Z, Lv Y	REL	2026-12-09
-EMD-67588	CryoEM structure of CUL2-RBX1-EloB-EloC-ZER1-E7 in the compact state	Li Z, Lv Y	REL	2026-12-09
-EMD-67596	Cryo-EM map of CUL2-RBX1-EloB-EloC-ZER1-E7-RB	Li Z, Lv Y	REL	2026-12-09
-EMD-67610	Composite map. Complex of CUL2-RBX1-EloB-EloC-ZER1-E7	Li Z, Lv Y	REL	2026-12-09
-EMD-67828	CPV in complex with VHH180(asymmetric reconstruction)	Wang J, Dong H, Liu T	REL	2026-12-09
-EMD-67829	CPV in complex with VHH180	Wang J, Dong H, Liu T	REL	2026-12-09
-EMD-67830	CPV in complex with VHH60	Wang J, Dong H, Liu T	REL	2026-12-09
-EMD-68594	Cryo-EM structure of the Thermus thermophilus SecDF in complex with a peptide	Takahashi JF, Kohga H, Miyazaki R, Tsukazaki T	REL	2026-12-09
-EMD-69895	cryo-electron tomogram of in vitro restimulated tumor-infiltrating lymphocyte from patients with lung adenocarcinoma	Zhang X, Pan B, Su L	REL	2026-12-09
-EMD-69896	cryo-electron tomogram of the cytoplasmic region of one Jurkat T cell	Zhang X, Pan B, Dong X	REL	2026-12-09
-EMD-69902	In-cell map of Hsp60-Hsp10 complex from Jurkat cells by subtomogram averaging	Zhang X, Pan B, Dong X, Cui Z	REL	2026-12-09
-EMD-76064	Cryo-EM structure of tubulin	Fung HYJ, Bonventre E, Chen Z, Rice LM	REL	2026-12-09
-EMD-77252	GluA1-y4 closed state with competitive antagonist ZK (Composite)	Newton TP, Yen LY, Gangwar SP, Sobolevsky AI	REL	2026-12-09
-EMD-77253	GluA1-y4 open state with (R,R)-2b + Glu (LBD-TMD)	Newton TP, Yen LY, Gangwar SP, Sobolevsky AI	REL	2026-12-09
-EMD-77867	Classic RORgt response element installed at Superhelical location -6.5 on a nucleosome.	Strutzenberg TS, Lyumkis D	REL	2026-12-09
-EMD-78125	In situ structure of the Andes virus one-start ribonucleoprotein	Huang Y, Liu Y, Coral N, Zaiss A, Arumugaswami V, Zhou ZH	REL	2026-12-09
-EMD-80479	Structure of mouse iNOS oxygenase dimer	Chen L, Shi Y	REL	2026-12-09
-EMD-80881	Cryo-EM structure of recombinant hexameric p97	Basturk E, Destan E, Yapici I, Takasu A, Senda T, Sahinbas G, Caliseki M, Kabasakal BV, DeMirci H, Dinler Doganay G	REL	2026-12-09
-EMD-80889	Cryo-EM structure of recombinant dodecameric p97	Basturk E, Destan E, Yapici I, Takasu A, Senda T, Sahinbas G, Caliseki M, Kabasakal BV, DeMirci H, Dinler Doganay G	REL	2026-12-09
-EMD-80892	Cryo-EM structure of recombinant human dodecameric p97/VCP	Basturk E, Destan E, Yapici I, Takasu A, Senda T, Sahinbas G, Caliseki M, Kabasakal BV, DeMirci H, Dinler Doganay G	REL	2026-12-09
-EMD-81358	Cryo-EM structure of RSV F trimer bound to D25 Fab (construct RVF-88B)	Peng W, Zhang W, Liu LJ	REL	2026-12-09
-EMD-81424	Cryo-EM structure of RSV F trimer bound to D25 Fab (construct VF400)	Peng W, Zhang W, Liu LJ	REL	2026-12-09
-EMD-81660	Cryo-EM structure of RSV F trimer bound to D25 Fab (construct RVF-88A)	Peng W, Zhang W, Liu LJ	REL	2026-12-09
-EMD-83748	Cryo-EM structure for HAdV11 knob in complex of H1L4 Fab.	Yang Y, Yuan B	REL	2026-12-09
-EMD-83751	PfRH5,P20-2 Fab, CYRPA	Wang Q, Yang B	REL	2026-12-09
-EMD-84839	Structure of E.coli RtcB2 and 30S subunit complex	Tian Y, Zhou Q, Yu T, Zeng F	REL	2026-12-09
-EMD-84910	Structure of E.coli RtcB2 and 30S subunit complex	Tian Y, Zhou Q, Yu T, Zeng F	REL	2026-12-09
-EMD-84913	Structure of damaged 30S cleaved by CdiA-CT	Tian Y, Zhou Q, Yu T, Zeng F	REL	2026-12-09
-EMD-84918	Structure of E.coli RtcB2 and 30S subunit complex	Tian Y, Zhou Q, Yu T, Zeng F	REL	2026-12-09
-EMD-90151	GMM-based focused refinement on TRPV1, reprocessing of EMPIAR-10059	Chen M	REL	2026-12-09
-EMD-90152	GMM-based focused refinement on a CryoET dataset of mitochondrial ATP synthase - reprocessing of EMPIAR-11830	Chen M	REL	2026-12-09
-EMD-100286	Cryo-electron tomogram of Schizochytrium mitochondria	Melnik M, Waltz F	REL	2026-12-09
-EMD-100287	Cryo-electron tomogram of Ovulinata parva mitochondria	Melnik M, Waltz F	REL	2026-12-09
-EMD-100295	Subtomogram average of the Phaeodactylum tricornutum mitoribosome - SSU focus	Melnik M, Waltz F	REL	2026-12-09
-EMD-100297	Subtomogram average of the Phaeodactylum tricornutum mitoribosome - membrane-bound class	Melnik M, Waltz F	REL	2026-12-09
-EMD-100421	Cryo-electron tomogram of tdTomato- and eGFP-expressing Mycobacterium abscessus Rough cords (low mag)	Petersen M, Mishra R, Weber MS, Rafalik A, Acharya B, Brown T, Lechner V, Bousquet C, Hoos M, Kummer A, Guerrero E, Papson C, Aboagye A, Lee BS, Sdunnus S, Berney M, Hannebelle M, Riggi M, Swarts B, Chavent M, Im W, Weiss GL, Thacker VV	REL	2026-12-09
-EMD-100466	Subtomogram average of Phaeodactylum tricornutum ATP synthase - State 1	Melnik M, Waltz F	REL	2026-12-09
-EMD-57631	Dynein-Dynactin-BICD2 complex - CC1 box interaction with dynein LIC	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57634	Dynein-Dynactin-FIP3 complex - pointed end interactions with the adaptor	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57690	Dynein-Dynactin-HOOK3 complex - HBS1 interaction between HOOK3-A and dynein-A2	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57697	Dynein-Dynactin-BICD2 complex - composite	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57703	Dynein-Dynactin-HOOK3 complex - consensus	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57720	Dynein-Dynactin-HOOK3 complex - HBS2/3 interactions	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-57722	Dynein-Dynactin-HOOK3 complex - HBS1 interaction between HOOK3-A and dynein-B1	d'Amico EA, Carter AP	REL	2026-12-09
-EMD-59138	Cryo-EM structure of human NLRP3-NEK7 complex bound to compound guiding pyridazino-indole design	Classen M, Kovacik L, Clairfeuille T, Bouche L, Mesch S, Steiner S, Guba W, Paehler A, Tosstorff A, Schnider C, Patiny-Adam A, Marx A, Mracsko EZ, Hendrick AG, Rigo P, Schlicht S, Siegrist Y-M, Jaeschke G	REL	2026-12-09
-EMD-59489	In vitro reconstituted microtubule doublets with FAP20 and PACRG	Mukherjee S, Batman U, Khuntsariya D, Braun M, Lansky Z, Guichard P, Hamel V	REL	2026-12-09
-EMD-59490	In vitro reconstituted microtubule doublets	Mukherjee S, Batman U, Khuntsariya D, Braun M, Lansky Z, Guichard P, Hamel V	REL	2026-12-09
-EMD-69897	In-cell map of ribosome from Jurkat cells by subtomogram averaging	Zhang X, Pan B, Dong X	REL	2026-12-09
-EMD-70955	Two protofilament structure of alpha1B and betaI/IVb microtubule bound to GDP	Zehr EA, Roll-Mecak A	REL	2026-12-09
-EMD-71092	Two protofilament structure of alpha1B and betaI/IVb microtubule bound to GMPCPP	Zehr EA, Roll-Mecak A	REL	2026-12-09
-EMD-74072	CryoEM structure of OrfX3-P47 complex from Clostridium botulinum E1	Gao L, Jin R	REL	2026-12-09
-EMD-74085	IT4VAR19 CIDRa1.1 in complex with F5 and B43 fabs	Raghavan SSR, Ward AB	REL	2026-12-09
-EMD-74095	HB3VAR03 CIDRa1.4 in complex with F5 and C50 fabs	Raghavan SSR, Ward AB	REL	2026-12-09
-EMD-74937	3A3 and 3A5 plus EBV gB trimer with "deliDoP" mutations and I5350A2hN (prefusion conformation) - Global refinement	McCallum M, Veesler D, Seattle Structural Genomics Center for Infectious Disease (SSGCID)	REL	2026-12-09
-EMD-75872	Structure of the HCV IRES initiation complex at the AUG start codon bound by human eIF5	Chan MC, McGuire SF, Lapointe CP, Campbell MG	REL	2026-12-09
-EMD-76219	Map of HCV IRES initiation complex at the AUG start codon bound by human eIF5 - standby state	Chan MC, McGuire SF, Lapointe CP, Campbell MG	REL	2026-12-09
-EMD-77199	GluA1-y7-CNIH1 in the desensitized state (LBD-TMD composite)	Yen LY, Sobolevksy AI, Newton TP, Gangwar SP	REL	2026-12-09
-EMD-77202	GluA1-y7-CNIH in the desensitized state (LBD-TMD consensus refinement)	Yen LY, Sobolevsky AI, Newton TP, Gangwar SP	REL	2026-12-09
-EMD-77207	GluA1-y7-CNIH1 in the active state (LBD-TMD composite)	Yen LY, Sobolevksy AI, Newton TP, Gangwar SP	REL	2026-12-09
-EMD-77208	GluA1-y7-CNIH in the active state (LBD-TMD consensus refinement)	Yen LY, Sobolevsky AI, Newton TP, Gangwar SP	REL	2026-12-09
-EMD-77209	GluA1-y7-CNIH + (R,R)- 2b) + Glu (active state, TMD only)	Yen LY, Sobolevsky AI, Newton TP, Gangwar SP	REL	2026-12-09
-EMD-77210	GluA1-y7-CNIH + (R,R)- 2b) + Glu (active state, LBD only)	Yen LY, Sobolevsky AI, Newton TP, Gangwar SP	REL	2026-12-09
-EMD-77866	RORgt bound to classic response element on super helical location -6.5 on the nucleosome.	Strutzenberg TS, Lyumkis D	REL	2026-12-09
-EMD-78124	In situ structure of the Andes virus glycoprotein complex	Huang Y, Liu Y, Coral N, Zaiss A, Arumugaswami V, Zhou ZH	REL	2026-12-09
-EMD-78126	In situ structure of the Andes virus two-start ribonucleoprotein	Huang Y, Liu Y, Coral N, Zaiss A, Arumugaswami V, Zhou ZH	REL	2026-12-09
-EMD-79673	P. AERUGINOSA PA14 DEAR DODECAMER, an ADP deaminase toxin	Lin H-C, King-Roberts D, Tong L	REL	2026-12-09
-EMD-83838	PfRH5,P27-1 Fab, CYRPA	Wang Q, Yang B	REL	2026-12-09
+EMD-54259	Epstein-Barr virus BALF2 ssDNA Cryo-EM Reconstruction	Apte GR, Nowotny M, Figiel M	REL	2026-12-16
+EMD-54260	HSV-1 ICP8 Filament	Apte GR, Czarnocki-Cieciura M, Nowotny M, Figiel M	REL	2026-12-16
+EMD-54285	HSV1 UL12-ICP8 recombinase complex with DNA	Patra S, Czarnocki-Cieciura M, Nowotny M, Figiel M	REL	2026-12-16
+EMD-55921	Plasmodium falciparum Niemann-Pick type C1-related protein bound to MMV009108	Kohling A, Korkhov VM	REL	2026-12-16
+EMD-55934	subtomogram average of the P. urativorans 70S ribosome - decoding state	Helmke M, Kopetschke S, Pfeffer S	REL	2026-12-16
+EMD-55937	subtomogram average of the P. urativorans 70S ribosome - translocating state	Helmke M, Kopetschke S, Pfeffer S	REL	2026-12-16
+EMD-55939	subtomogram average of the P. urativorans 70S ribosome / (+) Balon / (-) P-site tRNA	Helmke M, Kopetschke S, Pfeffer S	REL	2026-12-16
+EMD-55941	subtomogram average of the P. urativorans 70S ribosome: abrupt stress - collided disome - leading ribosome	Helmke M, Kopetschke S, Pfeffer S	REL	2026-12-16
+EMD-55965	N-acetyl-L-glutamate kinase in complex with a PII variant without T-loop from Synechocystis sp. PCC 6803	Shvarev D, Elshereef AA, Selim KA	REL	2026-12-16
+EMD-55984	Cryo-EM structure of PfHT1 in complex with MMV12	Gulati A, Suades A, Drew D	REL	2026-12-16
+EMD-55991	Cryo-EM structure of the RAF1-HSP90-CDC37 complex (class RHC_b)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-55995	Cryo-EM structure of the RAF1-HSP90-CDC37 complex (class RHC_c4)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-55997	Cryo-EM structure of the RAF1-HSP90-CDC37 complex (class RHCC)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-55998	Cryo-EM structure of the RAF1-HSP90-CDC37 complex (class RRHCC_c0)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-56002	Cryo-EM structure of the RAF1-HSP90-CDC37 complex (class RRHCC_c2)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-56005	Cryo-EM structure of the RAF1-HSP90-CDC37 complex (class RRHCC_c5)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-56006	Cryo-EM structure of the RAF1-HSP90-CDC37 complex (class RRHCC_c6)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-56008	Cryo-EM structure of the RAF1-HSP90-CDC37-p23 complex (class RHCp23_p)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-56013	Cryo-EM structure of PfHT1 in complex with C3361	Gulati A, Suades A, Drew D	REL	2026-12-16
+EMD-56422	Structure of DDK phosphorylated Xenopus Laevis MCM double hexamer bound to dsDNA	Kanade M, Maruntel I, Gaubitz C, Duxin JP, Miller TCR	REL	2026-12-16
+EMD-56431	Structure of Xenopus Laevis MCM double hexamer on dsDNA	Kanade M, Maruntel I, Gaubitz C, Duxin JP, Miller TCR	REL	2026-12-16
+EMD-56778	UL9 dimer from HSV-1 in absence of oriS - local map 2	Cunill-Subiranas P, Kummer E	REL	2026-12-16
+EMD-58186	Subtomogram average of F-actin from demembranated human fibroblasts	So-Last MGF, Hale T, Allegretti MA	REL	2026-12-16
+EMD-58488	80S ribosome from Fap7-depleted yeast (small subunit body with the platform)	Bonnettaz B, Vayssiere M, Leulliot N	REL	2026-12-16
+EMD-58489	80S ribosome from Fap7-depleted yeast (small subunit head)	Bonnettaz B, Vayssieres M, Leulliot N	REL	2026-12-16
+EMD-58490	80S ribosome from Fap7-depleted yeast (small subunit body without the platform, focused map)	Bonnettaz B, Vayssieres M, Leulliot N	REL	2026-12-16
+EMD-58493	Free small ribosomal subunit from the E. coli ybeY deletion mutant (mature-like class, consensus map)	Bonnettaz B, Leulliot N, Smirnov A	REL	2026-12-16
+EMD-58494	Free small ribosomal subunit from the E. coli ybeY deletion mutant (mature-like class, head)	Bonnettaz B, Leulliot N, Smirnov A	REL	2026-12-16
+EMD-58495	Free small ribosomal subunit from the E. coli ybeY deletion mutant (major class)	Bonnettaz B, Leulliot N, Smirnov A	REL	2026-12-16
+EMD-58536	Sinapis alba 70S ribosome (30S focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58537	Sinapis alba 70S ribosome (70S consensus reconstruction)	Webster MW	REL	2026-12-16
+EMD-58538	Synechocystis sp. PCC 6803 70S ribosome in non-translating state bound to Balon (50S focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58539	Synechocystis sp. PCC 6803 70S ribosome in non-translating state bound to Balon (30S focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58540	Synechocystis sp. PCC 6803 70S ribosome in non-translating state bound to EF-Tu (50S focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58549	Synechocystis sp. PCC 6803 70S ribosome (bS1 and bS23 focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58550	Synechocystis sp. PCC 6803 70S ribosome (50S region 5 focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58577	Quaternary complex of HSV-1 recombinase with an additional ICP8 molecule and DNA	Patra S, Czarnocki-Cieciura M, Nowotny M, Figiel M	REL	2026-12-16
+EMD-58657	Synechocystis sp. PCC 6803 70S ribosome in non-translating state bound to EF-Tu	Webster MW	REL	2026-12-16
+EMD-58658	Synechocystis sp. PCC 6803 70S ribosome in non-translating state bound to Balon	Webster MW	REL	2026-12-16
+EMD-67442	Structure of the ALKA channel	Gong DS	REL	2026-12-16
+EMD-67500	A focused map of the human 26S proteasome in the EC1-ED0 double-cap state (EMD-62113), focusing on the 19S regulatory particle region (EC1).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67502	Consensus map of human 26S proteasome in EC1-ED1 double-cap state (EMD-62114), also serving as focused map on the 20S core particle region via pseudo-single cap extraction strategy with C2/D2 symmetry	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67505	Consensus map of human 26S proteasome in EC1-ED2 double-cap state (EMD-62115), also serving as focused map on the 20S core particle region via pseudo-single cap extraction strategy with C2/D2 symmetry	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67506	A focused map of the human 26S proteasome in the EC1-ED2 double-cap state (EMD-62115), focusing on the 19S regulatory particle region (EC1).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67507	A focused map of the human 26S proteasome in the EC1-ED2 double-cap state (EMD-62115), focusing on the 19S regulatory particle region (ED2).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67508	Consensus map of human 26S proteasome in EC2-EC2 double-cap state (EMD-62116), also serving as focused map on the 20S core particle region via pseudo-single cap extraction strategy with C2/D2 symmetry	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67509	A focused map of the human 26S proteasome in the EC2-EC2 double-cap state (EMD-62116), focusing on the 19S regulatory particle region (EC2).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67510	A focused map of the human 26S proteasome in the EC2-EC2 double-cap state (EMD-62116), focusing on the 19S regulatory particle region (EC2).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67511	Consensus map of human 26S proteasome in EC2-ED0 double-cap state (EMD-62117), also serving as focused map on the 20S core particle region via pseudo-single cap extraction strategy with C2/D2 symmetry	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67512	A focused map of the human 26S proteasome in the EC2-ED0 double-cap state (EMD-62117), focusing on the 19S regulatory particle region (EC2).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67528	Consensus map of human 26S proteasome in ED0-ED1 double-cap state (EMD-62121), also serving as focused map on the 20S core particle region via pseudo-single cap extraction strategy with C2/D2 symmetry	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67530	A focused map of the human 26S proteasome in the ED0-ED1 double-cap state (EMD-62121), focusing on the 19S regulatory particle region (ED1).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67532	A focused map of the human 26S proteasome in the ED0-ED2 double-cap state (EMD-62122), focusing on the 19S regulatory particle region (ED0).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67533	A focused map of the human 26S proteasome in the ED0-ED2 double-cap state (EMD-62122), focusing on the 19S regulatory particle region (ED2).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67534	Consensus map of human 26S proteasome in ED1-ED1 double-cap state (EMD-62123), also serving as focused map on the 20S core particle region via pseudo-single cap extraction strategy with C2/D2 symmetry	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67535	A focused map of the human 26S proteasome in the ED1-ED1 double-cap state (EMD-62123), focusing on the 19S regulatory particle region (ED1).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67537	Consensus map of human 26S proteasome in ED1-ED2 double-cap state (EMD-62124), also serving as focused map on the 20S core particle region via pseudo-single cap extraction strategy with C2/D2 symmetry	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67569	Locally refined cryo-EM structure of the FPV-fTfR complex	Zhang D, Zhang ZT, Ke XL, Xie YF, Fang LY, Shen Z, Cao SB, Shu B, Shi YJ, Peng GQ	REL	2026-12-16
+EMD-67655	Kv1.3 transmembrane domain binding to PAP-1, inactivated state	Zhang Y, Liu S	REL	2026-12-16
+EMD-67676	The cryo-EM structure of GSDME	Dong CJ, Mo F	REL	2026-12-16
+EMD-67736	Cryo-EM structure of the (dimeric) insect ATP synthase-human Pgp complex (at rotary state 2)	Kai S, Min L	REL	2026-12-16
+EMD-67737	Cryo-EM structure of the (dimeric) insect ATP synthase-human Pgp complex (at rotary state 3)	Kai S, Min L	REL	2026-12-16
+EMD-67738	Cryo-EM structure of the (dimeric) insect ATP synthase Fo-human Pgp complex	Kai S, Min L	REL	2026-12-16
+EMD-68416	First cryo-EM conformational class of LHCII after pressure incubation of 1.3 GPa, named as LHCII (more detergent).	Liao GH, Weng YX, Ding W	REL	2026-12-16
+EMD-68458	Second cryo-EM conformational class of LHCII after pressure incubation of 1.3 GPa, named as LHCII (less detergent).	Liao GH, Weng YX, Ding W	REL	2026-12-16
+EMD-70205	CryoEM Structure of Gq-coupled MRGPRX1 in coupled with de novo protein mM1_068 (F8)	Krumm BE, Roth BL	REL	2026-12-16
+EMD-70415	H5N1 HA in complex with rC10 Fab	Wang YQ, Salas E, Liang B	REL	2026-12-16
+EMD-70859	SpCas9 bound to 2'-fluoro modified crRNA, tracrRNA, and target DNA	Korolev S, Gagnon K	REL	2026-12-16
+EMD-70941	Structure of Geobacillus stearothermophilus RNase P holoenzyme in 5 mM Ca2+	Lee Y-T, Stagno JR, Wang Y-X	REL	2026-12-16
+EMD-70997	Structure of Geobacillus stearothermophilus RNase P holoenzyme tetraloop mutant (sub-conformation 1)	Lee Y-T, Stagno JR, Wang Y-X	REL	2026-12-16
+EMD-70998	Structure of Geobacillus stearothermophilus RNase P holoenzyme tetraloop mutant (sub-conformation 2)	Lee Y-T, Stagno JR, Wang Y-X	REL	2026-12-16
+EMD-71000	Structure of Geobacillus stearothermophilus RNase P holoenzyme tetraloop mutant in complex with precursor tRNA	Lee Y-T, Stagno JR, Wang Y-X	REL	2026-12-16
+EMD-71122	Mouse Liver NDUFS4 Knockout Open Supercomplex I +III2 with assembly factor NDUFAF2	Ayala-Hernandez MG, Letts JL, Padavannil A	REL	2026-12-16
+EMD-71178	Mouse Liver Wildtype Open Respirasome Consensus	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71179	Mouse Liver Wildtype Open Respirasome Membrane Arm	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71180	Mouse Liver Wildtype Open Respirasome Complex IV	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71181	Mouse Liver Wildtype Open Respirasome Peripheral Arm	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71182	Mouse Liver Wildtype Open Respirasome Heel	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71183	Mouse Liver Wildtype Open Respirasome Complex III	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71184	Mouse Liver Wildtype Closed Respirasome Consensus	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71186	Mouse Liver Wildtype Closed Respirasome Complex IV	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71188	Mouse Liver Wildtype Closed Respirasome Heel	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71225	Mouse Liver NDUFS4 Knockout Closed Supercomplex I +III2 with assembly factor NDUFAF2	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71943	Native metabotropic glutamate receptor from mouse brain, ROO state R2R2 homodimer	Wright NJ, Roth BL	REL	2026-12-16
+EMD-71944	Native metabotropic glutamate receptor from mouse brain, RCiO state R2RX	Wright NJ, Roth BL	REL	2026-12-16
+EMD-71945	Native metabotropic glutamate receptor from mouse brain, RCO state R2R2 homodimer	Wright NJ, Roth BL	REL	2026-12-16
+EMD-71948	Native metabotropic glutamate receptor from mouse brain, ACC R2R2 homodimer VFT focused consensus	Wright NJ, Roth BL	REL	2026-12-16
+EMD-75497	Full length of APOBEC3B in complex with EBV BORF2	Fried WA, Chen XS, Li Z	REL	2026-12-16
+EMD-75609	Rubisco MITH1 complex consensus map	Bouvette J, Ergun SL, Jonikas MC	REL	2026-12-16
+EMD-77054	Hexameric structure of a monolignol dehydrogenase from Xanthomonas citri subsp. citri	Brilhante AJVC, Barra ALC, Ciol H, Giuseppe PO	REL	2026-12-16
+EMD-77055	Dodecameric structure of a monolignol dehydrogenase from Xanthomonas citri subsp. citri	Barra ALC, Ciol H, Brilhante AJVC, Giuseppe PO	REL	2026-12-16
+EMD-83436	Structure of the SARS-CoV-2 spike glycoprotein in complex with S-880008	Sanaki T, Kawaguchi Y, Anraku Y, Kusumoto Y, Sato A, Toba S, Taniguchi K, Yamamoto A, Maruyama Y, Miyamoto T, Takahara S, Arita S, Natsume Y, Morita H, Mayumi K, Haruna T, Izawa M, Kita S, Sasaki M, Orba Y, Hashiguchi T, Sawa H, Mikamiyama H, Shishido T, Maenaka K	REL	2026-12-16
+EMD-83438	Structure of SARS-CoV-2 spike glycoprotein in complex with S-880008 derivative compound 8	Sanaki T, Kawaguchi Y, Anraku Y, Kusumoto Y, Sato A, Toba S, Taniguchi K, Yamamoto A, Maruyama Y, Miyamoto T, Takahara S, Arita S, Natsume Y, Morita H, Mayumi K, Haruna T, Izawa M, Kita S, Sasaki M, Orba Y, Hashiguchi T, Sawa H, Mikamiyama H, Shishido T, Maenaka K	REL	2026-12-16
+EMD-83440	Structure of the SARS-CoV-2 spike glycoprotein in complex with S-880008 derivative compound 9	Sanaki T, Kawaguchi Y, Anraku Y, Kusumoto Y, Sato A, Toba S, Taniguchi K, Yamamoto A, Maruyama Y, Miyamoto T, Takahara S, Arita S, Natsume Y, Morita H, Mayumi K, Haruna T, Izawa M, Kita S, Sasaki M, Orba Y, Hashiguchi T, Sawa H, Mikamiyama H, Shishido T, Maenaka K	REL	2026-12-16
+EMD-83441	Structure of the SARS-CoV-2 spike RBD/SD1/NTD in complex with S-880008 derivative compound 9	Sanaki T, Kawaguchi Y, Anraku Y, Kusumoto Y, Sato A, Toba S, Taniguchi K, Yamamoto A, Maruyama Y, Miyamoto T, Takahara S, Arita S, Natsume Y, Morita H, Mayumi K, Haruna T, Izawa M, Kita S, Sasaki M, Orba Y, Hashiguchi T, Sawa H, Mikamiyama H, Shishido T, Maenaka K	REL	2026-12-16
+EMD-83442	Structure of the SARS-CoV-2 spike glycoprotein in complex with S-880008 derivative compound 10	Sanaki T, Kawaguchi Y, Anraku Y, Kusumoto Y, Sato A, Toba S, Taniguchi K, Yamamoto A, Maruyama Y, Miyamoto T, Takahara S, Arita S, Natsume Y, Morita H, Mayumi K, Haruna T, Izawa M, Kita S, Sasaki M, Orba Y, Hashiguchi T, Sawa H, Mikamiyama H, Shishido T, Maenaka K	REL	2026-12-16
+EMD-83443	Structure of the SARS-CoV-2 spike RBD/SD1/NTD in complex with S-880008 derivative compound 10	Sanaki T, Kawaguchi Y, Anraku Y, Kusumoto Y, Sato A, Toba S, Taniguchi K, Yamamoto A, Maruyama Y, Miyamoto T, Takahara S, Arita S, Natsume Y, Morita H, Mayumi K, Haruna T, Izawa M, Kita S, Sasaki M, Orba Y, Hashiguchi T, Sawa H, Mikamiyama H, Shishido T, Maenaka K	REL	2026-12-16
+EMD-83444	SARS-CoV-2 spike glycoprotein in complex with S-880008 derivative compound 11 (1-up state)	Sanaki T, Kawaguchi Y, Anraku Y, Kusumoto Y, Sato A, Toba S, Taniguchi K, Yamamoto A, Maruyama Y, Miyamoto T, Takahara S, Arita S, Natsume Y, Morita H, Mayumi K, Haruna T, Izawa M, Kita S, Sasaki M, Orba Y, Hashiguchi T, Sawa H, Mikamiyama H, Shishido T, Maenaka K	REL	2026-12-16
+EMD-83447	SARS-CoV-2 spike glycoprotein in presence of S-880008 derivative compound 12 (3-down state)	Sanaki T, Kawaguchi Y, Anraku Y, Kusumoto Y, Sato A, Toba S, Taniguchi K, Yamamoto A, Maruyama Y, Miyamoto T, Takahara S, Arita S, Natsume Y, Morita H, Mayumi K, Haruna T, Izawa M, Kita S, Sasaki M, Orba Y, Hashiguchi T, Sawa H, Mikamiyama H, Shishido T, Maenaka K	REL	2026-12-16
+EMD-83448	SARS-CoV-2 spike glycoprotein in complex with S-880008 derivative compound 12 (1-up state)	Sanaki T, Kawaguchi Y, Anraku Y, Kusumoto Y, Sato A, Toba S, Taniguchi K, Yamamoto A, Maruyama Y, Miyamoto T, Takahara S, Arita S, Natsume Y, Morita H, Mayumi K, Haruna T, Izawa M, Kita S, Sasaki M, Orba Y, Hashiguchi T, Sawa H, Mikamiyama H, Shishido T, Maenaka K	REL	2026-12-16
+EMD-100488	Yeast Multifactor Complex (MFC) containing eIF1, eIF3, eIF5 and eIF2 as ternary complex (bound to GTP and Met-tRNAi)	Saez de la Fuente B, Villamayor-Belinchon L, Lopez-Redondo ML, Llacer JL	REL	2026-12-16
+EMD-49692	Cryo-EM Structure of GFP-Beta-Galactosidase from GFD-G Grid	Koo T, Cho US	REL	2026-12-16
+EMD-55924	Plasmodium falciparum Niemann-Pick type C1-related protein bound to G856-4236	Kohling A, Korkhov VM	REL	2026-12-16
+EMD-55940	subtomogram average of the P. urativorans 70S ribosome / (+) Balon / (+) P-site tRNA	Helmke M, Kopetschke S, Pfeffer S	REL	2026-12-16
+EMD-55979	Cryo-EM structure of PfHT1 in complex with WU-1	Gulati A, Suades A, Drew D	REL	2026-12-16
+EMD-56122	Structure of the CmdABC complex of A. aromatoleum in the turn-over state. State 3	Ruickoldt J, Wendler P	REL	2026-12-16
+EMD-56258	Cryo-EM map of the native conformation of complement component 3 (C3)	Guerra JPL, Andersen GR	REL	2026-12-16
+EMD-56259	Cryo-EM map of C3* (C3star), an intermediate conformation of complement component 3 (C3)	Guerra JPL, Andersen GR	REL	2026-12-16
+EMD-56266	Cryo-EM map of C3MA, methylamine activated complement component 3 (C3)	Guerra JPL, Andersen GR	REL	2026-12-16
+EMD-56688	UL9 dimer from HSV-1 bound to oriS-wt	Cunill-Subiranas P, Kummer E	REL	2026-12-16
+EMD-56690	ICP8 from HSV-1 bound to oriS*	Cunill-Subiranas P, Kummer E	REL	2026-12-16
+EMD-56779	UL9 dimer from HSV-1 bound to oriS-wt - consensus map	Cunill-Subiranas P, Kummer E	REL	2026-12-16
+EMD-56780	UL9-ICP8 complex from HSV-1 bound to oriS- local map 1	Cunill-Subiranas P, Kummer E	REL	2026-12-16
+EMD-56781	UL9 dimer from HSV-1 bound to oriS-wt - local map 2	Cunill-Subiranas P, Kummer E	REL	2026-12-16
+EMD-56782	UL9 dimer from HSV-1 bound to oriS-wt - local map 3	Cunill-Subiranas P, Kummer E	REL	2026-12-16
+EMD-57128	dCMGE-Mcm10 assembled on ARS1 DNA with Mcm7RA - State III	Palm G, Butryn A, Costa A	REL	2026-12-16
+EMD-57130	dCMGE-Mcm10 assembled on ARS1 DNA with Mcm7RA - State IV	Palm G, Butryn A, Costa A	REL	2026-12-16
+EMD-57131	sCMGE assembled on ARS1 DNA with Mcm10 and Mcm4RA	Palm G, Butryn A, Costa A	REL	2026-12-16
+EMD-57276	E. coli EDL933 T6SS secretion system spike VgrG loaded with RhsE and PpiB	Martinkus J, Hendrickx E, Jurenas D	REL	2026-12-16
+EMD-58486	80S ribosome from Fap7-depleted yeast (consensus map)	Bonnettaz B, Leulliot N, Vayssieres M	REL	2026-12-16
+EMD-58487	80S ribosome from Fap7-depleted yeast (large subunit)	Bonnettaz B, Vayssieres M, Leulliot N	REL	2026-12-16
+EMD-58531	Sinapis alba 70S ribosome (50S region 2 focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58532	Sinapis alba 70S ribosome (30S body focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58533	Sinapis alba 70S ribosome (30S shoulder focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58534	Sinapis alba 70S ribosome (30S head focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58535	Sinapis alba 70S ribosome (50S focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58546	Synechocystis sp. PCC 6803 70S ribosome (EF-Tu and tRNA focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58548	Synechocystis sp. PCC 6803 70S ribosome (uL1 stalk focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58552	Synechocystis sp. PCC 6803 70S ribosome (50S region 3 focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58563	Sinapis alba 70S ribosome in non-translating state bound to RRF and E-site tRNA (50S focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58565	Sinapis alba 70S ribosome (50S region 1 focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58999	Phenol soluble modulin alpha 1 amyloid fibril morphology I	Banerjee M, Landau M	REL	2026-12-16
+EMD-59016	Phenol soluble modulin alpha 1 amyloid fibril morphology II	Banerjee M, Landau M	REL	2026-12-16
+EMD-65027	huaman ALPK1 in active state	Yang XK, Zhu QY, Xiao JY	REL	2026-12-16
+EMD-67503	A focused map of the human 26S proteasome in the EC1-ED1 double-cap state (EMD-62114), focusing on the 19S regulatory particle region (EC1).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67504	A focused map of the human 26S proteasome in the EC1-ED1 double-cap state (EMD-62114), focusing on the 19S regulatory particle region (ED1).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67513	A focused map of the human 26S proteasome in the EC2-ED0 double-cap state (EMD-62117), focusing on the 19S regulatory particle region (ED0).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67515	Consensus map of human 26S proteasome in EC2-ED1 double-cap state (EMD-62118), also serving as focused map on the 20S core particle region via pseudo-single cap extraction strategy with C2/D2 symmetry	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67516	A focused map of the human 26S proteasome in the EC2-ED1 double-cap state (EMD-62118), focusing on the 19S regulatory particle region (EC2).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67517	A focused map of the human 26S proteasome in the EC2-ED1 double-cap state (EMD-62118), focusing on the 19S regulatory particle region (ED1).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67518	Consensus map of human 26S proteasome in EC2-ED2 double-cap state (EMD-62119), also serving as focused map on the 20S core particle region via pseudo-single cap extraction strategy with C2/D2 symmetry	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67519	A focused map of the human 26S proteasome in the EC2-ED2 double-cap state (EMD-62119), focusing on the 19S regulatory particle region (EC2).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67520	A focused map of the human 26S proteasome in the EC2-ED2 double-cap state (EMD-62119), focusing on the 19S regulatory particle region (ED2).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67526	A focused map of the human 26S proteasome in the ED0-ED0 double-cap state (EMD-62120), focusing on the 19S regulatory particle region (ED0).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67527	A focused map of the human 26S proteasome in the ED0-ED0 double-cap state (EMD-62120), focusing on the 19S regulatory particle region (ED0).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67529	A focused map of the human 26S proteasome in the ED0-ED1 double-cap state (EMD-62121), focusing on the 19S regulatory particle region (ED0).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67536	A focused map of the human 26S proteasome in the ED1-ED1 double-cap state (EMD-62123), focusing on the 19S regulatory particle region (ED1).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67538	A focused map of the human 26S proteasome in the ED1-ED2 double-cap state (EMD-62124), focusing on the 19S regulatory particle region (ED1).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67550	A focused map of the human 26S proteasome in the ED2-ED2 double-cap state (EMD-62125), focusing on the 19S regulatory particle region (ED2).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67576	Dimer Structure of YejK-like Protein Pag2A	Liu B, Yuan S, Chen H, Yan R	REL	2026-12-16
+EMD-67577	Structure of the YejK-like protein Pag2A in complex with the DNA-mimicking protein Ocr	Liu B, Yuan S, Chen H, Yan R	REL	2026-12-16
+EMD-67579	Tetramer Structure of YejK-like Protein Pag2A	Liu B, Yuan S, Chen H, Yan R	REL	2026-12-16
+EMD-68213	Structure of the human NTCP-Nb87 complex without inhibitors	Chen L, Xu J	REL	2026-12-16
+EMD-68684	Cryo-EM structure of B0AT2 in apo state	Cao YL, Cao YL, Lei M	REL	2026-12-16
+EMD-68740	Cryo-EM structure of Leucine-bound B0AT2	Cao YL, Cao YL, Lei M	REL	2026-12-16
+EMD-69178	Cryo-EM structure of STING-cGAMP-C92 complex	Lu DF	REL	2026-12-16
+EMD-69912	Cryo-EM Structure of stomatal CO2 sensor MAP kinase MPK4 and Raf-like kinase HT1 heterodimer	Hosaka T, Shirouzu M	REL	2026-12-16
+EMD-71170	Mouse Liver NDUFS4 Knockout Supercomplex Complex I Q/P subassembly intermediate (N-less), with assembly factor NDUFAF2 +III2 Membrane Arm	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71171	Mouse Liver NDUFS4 Knockout Supercomplex Complex I Q/P subassembly intermediate (N-less), with assembly factor NDUFAF2 +III2 Complex III	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71191	Mouse Liver NDUFS4 Knockout Supercomplex Complex I Q/P subassembly intermediate (N-less), with NDUFA6, NDUFAB1-a and assembly factor NDUFAF2 +III2 Q module	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71192	Mouse Liver NDUFS4 Knockout Supercomplex Complex I Q/P subassembly intermediate (N-less), with NDUFA6, NDUFAB1-a and assembly factor NDUFAF2 +III2 Consensus	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71193	Mouse Liver NDUFS4 Knockout Supercomplex Complex I Q/P subassembly intermediate (N-less), with NDUFA6, NDUFAB1-a and assembly factor NDUFAF2 +III2 Membrane Arm	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71194	Mouse Liver NDUFS4 Knockout Supercomplex I +III2 with NDUFS6 and NDUFA12, Fully Assembled Consensus	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71195	Mouse Liver NDUFS4 Knockout Supercomplex I +III2 with NDUFS6 and NDUFA12, Fully Assembled Peripheral Arm	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71196	Mouse Liver NDUFS4 Knockout Supercomplex I +III2 with NDUFS6 and NDUFA12, Fully Assembled CIII	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71197	Mouse Liver NDUFS4 Knockout Supercomplex I +III2 with NDUFS6 and NDUFA12, Fully Assembled Membrane Arm	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71200	Mouse Liver NDUFS4 Knockout Supercomplex I +III2 with partial NDUFS6 CIII	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71216	Mouse Liver NDUFS4 Knockout Supercomplex I +III2 with NDUFS6 and NDUFA12, Fully Assembled	Ayala-Hernandez MG, Letts JL, Padavannil A	REL	2026-12-16
+EMD-71218	Mouse Liver NDUFS4 Knockout Supercomplex Complex I Q/P subassembly intermediate (N-less), with NDUFA6, NDUFAB1-a and assembly factor NDUFAF2 +III2	Ayala-Hernandez MG, Letts JL, Padavannil A	REL	2026-12-16
+EMD-71325	Cryo-EM structure of human immunogloblin M-Fc hexamer	Lyu M, Stadtmueller BM	REL	2026-12-16
+EMD-71939	Native metabotropic glutamate receptor from mouse brain, ACC state R2R3 heterodimer in complex with native GoA heterotrimer	Wright NJ, Roth BL	REL	2026-12-16
+EMD-71946	Native metabotropic glutamate receptor from mouse brain, native GoA heterotrimer focused subset	Wright NJ, Roth BL	REL	2026-12-16
+EMD-71947	Native metabotropic glutamate receptor from mouse brain, ACC R2RX VFT focused consensus	Wright NJ, Roth BL	REL	2026-12-16
+EMD-71950	Native metabotropic glutamate receptor from mouse brain, VFT focused R2 open (symmetry expanded ROO state)	Wright NJ, Roth BL	REL	2026-12-16
+EMD-74148	Human type 2 ip3 receptor in the resting state without ligands (single protomer focus mask).	Belayv V, Paknejad N, Hite RK	REL	2026-12-16
+EMD-74164	Human type 2 ip3 receptor in the resting state with ATP bound (single protomer focus refinement).	Belayv V, Paknejad N, Hite RK	REL	2026-12-16
+EMD-74177	Human type 2 ip3 receptor in the resting state with cAMP bound (beta-trefoil domain 1, beta-trefoil domain 2, and. armadillo repeat 1 focus refinement).	Belayv V, Paknejad N, Hite RK	REL	2026-12-16
+EMD-74189	Human type 2 IP3 receptor with three protomers in the resting state and one protomer in the preactivated state with ATP bound.	Belay V, Paknejad N	REL	2026-12-16
+EMD-78392	Human NHE6 at pH7.5	Schmiege P, Li X	REL	2026-12-16
+EMD-78398	Human NHE6 in low salt conditions	Schmiege P, Li X	REL	2026-12-16
+EMD-78597	Inactive hovlinc ribozyme with BL3-6 Fab chaperone (preliminary)	Disare M, Fuller JR, Brink AN, Gonia DP, Piccirilli JA	REL	2026-12-16
+EMD-79074	IRBIT bound to human ribonucleotide reductase catalytic subunit dATP-induced hexamers	Perez Goncalves GM, Drennan CL	REL	2026-12-16
+EMD-81312	Cryo-EM structure of TDH-related hemolysin TRH2 from Vibrio parahaemolyticus	Oki H, Ishii E, Pratama A, Kodama T, Iida T, Nakamura S, Kawahara K, Matsuda S	REL	2026-12-16
+EMD-83437	Structure of the SARS-CoV-2 spike RBD/SD1/NTD in complex with S-880008	Sanaki T, Kawaguchi Y, Anraku Y, Kusumoto Y, Sato A, Toba S, Taniguchi K, Yamamoto A, Maruyama Y, Miyamoto T, Takahara S, Arita S, Natsume Y, Morita H, Mayumi K, Haruna T, Izawa M, Kita S, Sasaki M, Orba Y, Hashiguchi T, Sawa H, Mikamiyama H, Shishido T, Maenaka K	REL	2026-12-16
+EMD-83439	Structure of the SARS-CoV-2 spike RBD/SD1/NTD in complex with S-880008 derivative compound 8	Sanaki T, Kawaguchi Y, Anraku Y, Kusumoto Y, Sato A, Toba S, Taniguchi K, Yamamoto A, Maruyama Y, Miyamoto T, Takahara S, Arita S, Natsume Y, Morita H, Mayumi K, Haruna T, Izawa M, Kita S, Sasaki M, Orba Y, Hashiguchi T, Sawa H, Mikamiyama H, Shishido T, Maenaka K	REL	2026-12-16
+EMD-83445	SARS-CoV-2 spike glycoprotein in complex with S-880008 derivative compound 11 (2-up state)	Sanaki T, Kawaguchi Y, Anraku Y, Kusumoto Y, Sato A, Toba S, Taniguchi K, Yamamoto A, Maruyama Y, Miyamoto T, Takahara S, Arita S, Natsume Y, Morita H, Mayumi K, Haruna T, Izawa M, Kita S, Sasaki M, Orba Y, Hashiguchi T, Sawa H, Mikamiyama H, Shishido T, Maenaka K	REL	2026-12-16
+EMD-83446	SARS-CoV-2 spike glycoprotein in complex with S-880008 derivative compound 11 (3-up state)	Sanaki T, Kawaguchi Y, Anraku Y, Kusumoto Y, Sato A, Toba S, Taniguchi K, Yamamoto A, Maruyama Y, Miyamoto T, Takahara S, Arita S, Natsume Y, Morita H, Mayumi K, Haruna T, Izawa M, Kita S, Sasaki M, Orba Y, Hashiguchi T, Sawa H, Mikamiyama H, Shishido T, Maenaka K	REL	2026-12-16
+EMD-84838	Cryo-EM structure of the HT1-MPK4 complex prepared without added NaHCO3	Hosaka T, Shirouzu M	REL	2026-12-16
+EMD-85107	Cryo-EM structure of Mycobacteriophage D29 baseplate core	Zhou B, Zhao Y, Xiong X	REL	2026-12-16
+EMD-85108	Cryo-EM structure of Mycobacteriophage D29 overall baseplate	Zhou B, Zhao Y, Xiong X	REL	2026-12-16
+EMD-90082	Cryo-EM structure of the endogenous YacL and NusG bound RNA polymerase complex from salmonella enterica	Bryant OJ, Lea SM	REL	2026-12-16
+EMD-90083	Cryo-EM structure of YifE bound RNA polymerase complex from salmonella enterica	Bryant OJ, Lea SM	REL	2026-12-16
+EMD-90473	Human glutamine synthetase R324C variant under apo conditions	Mejia EA, Greene ER	REL	2026-12-16
+EMD-90474	Human glutamine synthetase R324C under turnover condition	Mejia EA, Greene ER	REL	2026-12-16
+EMD-90475	Human glutamine synthetase R324C decamer with MSO bound	Mejia EA, Greene ER	REL	2026-12-16
+EMD-90476	Human glutamine synthetase R324C pentamer with MSO bound	Mejia EA, Greene ER, Tecson MCB, Gurung L	REL	2026-12-16
+EMD-90477	Human glutamine synthetase with ADP and MSO-P bound	Mejia EA, Greene ER	REL	2026-12-16
+EMD-90478	Human glutamine synthetase R341C mutant MSO-P bound	Mejia EA, Tecson MCB, Gurung L, Greene ER	REL	2026-12-16
+EMD-90479	Human glutamine synthetase R341C mutant under turnover conditions	Mejia EA, Greene ER	REL	2026-12-16
+EMD-90480	Human glutamine synthetase R341C mutant apo	Mejia EA, Greene ER	REL	2026-12-16
+EMD-55920	Plasmodium falciparum Niemann-Pick type C1-related protein (apo)	Kohling A, Korkhov VM	REL	2026-12-16
+EMD-55922	Plasmodium falciparum Niemann-Pick type C1-related protein bound to MMV028038	Kohling A, Korkhov VM	REL	2026-12-16
+EMD-55923	Plasmodium falciparum Niemann-Pick type C1-related protein bound to MMV019662	Kohling A, Korkhov VM	REL	2026-12-16
+EMD-55935	subtomogram average of the P. urativorans 70S ribosome - unrotated pre-translocating state	Helmke M, Kopetschke S, Pfeffer S	REL	2026-12-16
+EMD-55936	subtomogram average of the P. urativorans 70S ribosome - rotated pre-translocating state	Helmke M, Kopetschke S, Pfeffer S	REL	2026-12-16
+EMD-55938	subtomogram average of the P. urativorans 70S ribosome - post-translocating state	Helmke M, Kopetschke S, Pfeffer S	REL	2026-12-16
+EMD-55942	subtomogram average of the P. urativorans 70S ribosome: abrupt stress - collided disome - trailing ribosome	Helmke M, Kopetschke S, Pfeffer S	REL	2026-12-16
+EMD-55992	Cryo-EM structure of the RAF1-HSP90-CDC37 complex (class RHC_c1)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-55993	Cryo-EM structure of the RAF1-HSP90-CDC37 complex (class RHC_c2)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-55994	Cryo-EM structure of the RAF1-HSP90-CDC37 complex (class RHC_c3)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-55996	Cryo-EM structure of the RAF1-HSP90-CDC37 complex (class RHC_Cloc)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-55999	Cryo-EM structure of the RAF1-HSP90-CDC37 complex (class RRHCC_a4)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-56000	Cryo-EM structure of the RAF1-HSP90-CDC37 complex (class RRHCC_a6)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-56001	Cryo-EM structure of the RAF1-HSP90-CDC37 complex (class RRHCC_c1)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-56003	Cryo-EM structure of the RAF1-HSP90-CDC37 complex (class RRHCC_c3)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-56004	Cryo-EM structure of the RAF1-HSP90-CDC37 complex (class RRHCC_c4)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-56007	Cryo-EM structure of the RAF1-HSP90-CDC37-p23 complex (class RHCp23_c)	Mesa P, Aizpurua G, de-la-Puente-Ovejero L, Ciges-Tomas JR, Barbacid M, Garcia-Alonso S, Montoya G	REL	2026-12-16
+EMD-56120	Structure of the CmdABC complex of A. aromatoleum in the turn-over state. State 2.	Ruickoldt J, Wendler P	REL	2026-12-16
+EMD-56121	Structure of the CmdABC complex of A. aromatoleum in the turn-over state. State 1.	Ruickoldt J, Wendler P	REL	2026-12-16
+EMD-57126	dCMGE-Mcm10 assembled on ARS1 DNA with Mcm7RA - State I	Palm G, Butryn A, Costa A	REL	2026-12-16
+EMD-57127	dCMGE-Mcm10 assembled on ARS1 DNA with Mcm7RA - State II	Palm G, Butryn A, Costa A	REL	2026-12-16
+EMD-58518	Sinapis alba 70S ribosome in non-translating state bound to RRF and E-site tRNA (30S focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58520	Sinapis alba 70S ribosome in translating state bound to A-, P- and E-site tRNAs (30S focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58530	Sinapis alba 70S ribosome (50S region 3 focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58551	Synechocystis sp. PCC 6803 70S ribosome (50S region 4 focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58556	Synechocystis sp. PCC 6803 70S ribosome (50S region 1 focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58557	Synechocystis sp. PCC 6803 70S ribosome (30S body focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58561	Synechocystis sp. PCC 6803 70S ribosome (30S focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58562	Synechocystis sp. PCC 6803 70S ribosome (70S consensus reconstruction)	Webster MW	REL	2026-12-16
+EMD-58564	Sinapis alba 70S ribosome in translating state bound to A-, P- and E-site tRNAs (50S focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58566	Synechocystis sp. PCC 6803 70S ribosome (50S region 2 focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58655	Synechocystis sp. PCC 6803 ribosome in translating state with with A-, P- and E-site tRNAs	Webster MW	REL	2026-12-16
+EMD-58670	Sinapis alba chloroplast 70S ribosome in translating state bound to A-, P- and E-site tRNAs	Webster MW	REL	2026-12-16
+EMD-58852	Synechocystis sp. PCC 6803 70S ribosome	Webster MW	REL	2026-12-16
+EMD-67117	Cryo-EM structure of PI3Kalpha H1047R mutation in complex with RLY-2608	Liu X, Chen Y, Li G, Chen A	REL	2026-12-16
+EMD-67419	cryo-EM structure of DRT4 hexamer complex	Zheng J, Yu F	REL	2026-12-16
+EMD-67422	cryo-EM map of DRT4 two-hexamer complex	Zheng J, Yu F	REL	2026-12-16
+EMD-67496	Consensus map of human 26S proteasome in EC1-EC2 double-cap state (EMD-62112), also serving as focused map on the 20S core particle region via pseudo-single cap extraction strategy with C2/D2 symmetry	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67497	A focused map of the human 26S proteasome in the EC1-EC2 double-cap state (EMD-62112), focusing on the 19S regulatory particle region (EC1).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67498	A focused map of the human 26S proteasome in the EC1-EC2 double-cap state (EMD-62112), focusing on the 19S regulatory particle region (EC2).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67499	Consensus map of human 26S proteasome in EC1-ED0 double-cap state (EMD-62113), also serving as focused map on the 20S core particle region via pseudo-single cap extraction strategy with C2/D2 symmetry	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67501	A focused map of the human 26S proteasome in the EC1-ED0 double-cap state (EMD-62113), focusing on the 19S regulatory particle region (ED0).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67521	Consensus map of human 26S proteasome in ED0-ED0 double-cap state (EMD-62120), also serving as focused map on the 20S core particle region via pseudo-single cap extraction strategy with C2/D2 symmetry	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67531	Consensus map of human 26S proteasome in ED0-ED2 double-cap state (EMD-62122), also serving as focused map on the 20S core particle region via pseudo-single cap extraction strategy with C2/D2 symmetry	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67540	A focused map of the human 26S proteasome in the ED1-ED2 double-cap state (EMD-62124), focusing on the 19S regulatory particle region (ED2).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67542	Consensus map of human 26S proteasome in ED2-ED2 double-cap state (EMD-62125), also serving as focused map on the 20S core particle region via pseudo-single cap extraction strategy with C2/D2 symmetry	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67551	A focused map of the human 26S proteasome in the ED2-ED2 double-cap state (EMD-62125), focusing on the 19S regulatory particle region (ED2).	Wu Z, Chen E, Mao Y	REL	2026-12-16
+EMD-67587	ANKRD5-KO Mouse Sperm Axoneme DMT	Yin G, Zhu Y, Sun F	REL	2026-12-16
+EMD-68212	Structure of the human NTCP-Nb87 complex bound with inhibitor NTCPi-1	Chen L, Xu J	REL	2026-12-16
+EMD-68265	Btcap14 in apo state	Wang WH, Feng Y	REL	2026-12-16
+EMD-68266	Btcap14 bound ligands	Wang WH, Feng Y	REL	2026-12-16
+EMD-68268	Mycobacterium phage SWU1 connector complex	Bian Q, Gao Y	REL	2026-12-16
+EMD-68705	Cryo-EM structure of methionine-bound B0AT2	Cao YL, Cao YL, Lei M	REL	2026-12-16
+EMD-68730	Cryo-EM structure of Loratadine-bound B0AT2	Cao YL, Cao YL, Lei M	REL	2026-12-16
+EMD-68745	Cryo-EM structure of Proline-bound B0AT2	Cao YL, Cao YL, Lei M	REL	2026-12-16
+EMD-68754	Cryo-EM structure of Tiagabine-bound B0AT2	Cao YL, Cao YL, Lei M	REL	2026-12-16
+EMD-68908	The cryo-EM structure of RNA polymerase holoenzyme with ECF sigma factor HetZ	Liu XJ, Sun H, Zhang Y	REL	2026-12-16
+EMD-70076	Cryo-EM structure of the cyanobacterial HtpG N-terminal and middle domain dimer in complex with AMPPNP in a fully closed state	Jiang L, Ye Q, Boyenle ID, Liu Y	REL	2026-12-16
+EMD-70311	H5N1 HA in complex with rC7 Fab	Wang Y, Salas E, Liang B	REL	2026-12-16
+EMD-70346	H5N1 HA in complex with rC22 Fab	Wang YQ, Salas E, Liang B	REL	2026-12-16
+EMD-70393	H5N1 HA in complex with rC6 Fab	Wang YQ, Salas E, Liang B	REL	2026-12-16
+EMD-70394	HA + rMEDI8852	Wang YQ, Salas E, Liang B	REL	2026-12-16
+EMD-70420	H5N1 HA in complex with rC30 Fab	Wang YQ, Salas E, Liang B	REL	2026-12-16
+EMD-70638	Human Adenosine Deaminase Acting on dsRNA (ADAR2_E488Q) bound to dsRNA sequence derived from human GLI1 gene	Matthews MM, Wolf M	REL	2026-12-16
+EMD-70640	Human Adenosine Deaminase Acting on dsRNA (ADAR2_E488Q) bound to dsRNA sequence derived from serotonin 2c receptor pre-mRNA	Matthews MM, Wolf M	REL	2026-12-16
+EMD-71118	Mouse Liver NDUFS4 Knockout Open Supercomplex I +III2 with assembly factor NDUFAF2 Complex III	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71119	Mouse Liver NDUFS4 Knockout Open Supercomplex I +III2 with assembly factor NDUFAF2 Heel	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71120	Mouse Liver NDUFS4 Knockout Open Supercomplex I +III2 with assembly factor NDUFAF2 Consensus	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71121	Mouse Liver NDUFS4 Knockout Open Supercomplex I +III2 with assembly factor NDUFAF2 Peripheral Arm	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71124	Mouse Liver NDUFS4 Knockout Supercomplex I +III2 with partial NDUFS6 Peripheral Arm	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71169	Mouse Liver NDUFS4 Knockout Supercomplex Complex I Q/P subassembly intermediate (N-less), with assembly factor NDUFAF2 +III2 Q Module	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71173	Mouse Liver NDUFS4 Knockout Closed Supercomplex I +III2 with assembly factor NDUFAF2 Consensus	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71174	Mouse Liver NDUFS4 Knockout Closed Supercomplex I +III2 with assembly factor NDUFAF2 Peripheral Arm	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71175	Mouse Liver NDUFS4 Knockout Closed Supercomplex I +III2 with assembly factor NDUFAF2 Membrane Arm	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71176	Mouse Liver NDUFS4 Knockout Closed Supercomplex I +III2 with assembly factor NDUFAF2 Heel	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71177	Mouse Liver NDUFS4 Knockout Closed Supercomplex I +III2 with assembly factor NDUFAF2 Complex III	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71190	Mouse Liver NDUFS4 Knockout Supercomplex Complex I Q/P subassembly intermediate (N-less), with NDUFA6, NDUFAB1-a and assembly factor NDUFAF2 +III2 Complex III	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71199	Mouse Liver NDUFS4 Knockout Supercomplex I +III2 with partial NDUFS6 Consensus	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71213	Mouse Liver NDUFS4 Knockout Supercomplex I +III2 with partial NDUFS6 Membrane Arm	Ayala-Hernandez MG, Letts JA, Padavannil A	REL	2026-12-16
+EMD-71214	Mouse Liver NDUFS4 Knockout Supercomplex I +III2 with partial NDUFS6	Ayala-Hernandez MG, Letts JL, Padavannil A	REL	2026-12-16
+EMD-71219	Mouse Liver NDUFS4 Knockout Supercomplex Complex I Q/P subassembly intermediate (N-less), with assembly factor NDUFAF2 +III2	Ayala-Hernandez MG, Letts JL, Padavannil A	REL	2026-12-16
+EMD-71941	Native metabotropic glutamate receptor from mouse brain, ACC state R2R2 homodimer	Wright NJ, Roth BL	REL	2026-12-16
+EMD-71942	Native metabotropic glutamate receptor from mouse brain, ACC state R2R3 heterodimer	Wright NJ, Roth BL	REL	2026-12-16
+EMD-71949	Native metabotropic glutamate receptor from mouse brain, ACC R2R3 heterodimer VFT focused consensus	Wright NJ, Roth BL	REL	2026-12-16
+EMD-71951	Recombinant mGluR2 control, ACC state	Wright NJ, Roth BL	REL	2026-12-16
+EMD-71952	Recombinant mGluR2 control, RCO state	Wright NJ, Roth BL	REL	2026-12-16
+EMD-72034	Human F5 antibody Fab fragment bound to VEEV TC83 E1-E2 heterodimer fusion protein	Kim S, Segelke B, Shelby M, Wang Y	REL	2026-12-16
+EMD-75260	A DNA-binding protein structure with a cofactor protein	Li Z, Fried WA, Chen XS	REL	2026-12-16
+EMD-75610	Rubisco MITH1 complex focused map	Bouvette J, Ergun SL, Jonikas MC	REL	2026-12-16
+EMD-77683	Thiamine pyrophosphate riboswitch bound to Z2	Haack DB, Rudolfs B	REL	2026-12-16
+EMD-78387	Human NHE6 at pH6.5	Schmiege P, Li X	REL	2026-12-16
+EMD-81927	Cryo-EM structure of bacteriophage Avs-1 tube protein	Liu JY, Liu HR	REL	2026-12-16
+EMD-84922	Cryo-EM structure of the silkworm vitellogenin dimer	Li J, Hou Y	REL	2026-12-16
+EMD-84923	T=3 HBV capsid in complex with Matrix Domain of HBsAg PreS	Li J, Tao W, Chen L	REL	2026-12-16
+EMD-85056	Cryo-EM structure of Mycobacteriophage D29 capsid	Zhou B, Zhao Y, Li Z, Xiong X	REL	2026-12-16
+EMD-85057	Cryo-EM structure of Mycobacteriophage D29 capsid-portal	Zhou B, Zhao Y, Li Z, Xiong X	REL	2026-12-16
+EMD-85058	Cryo-EM structure of Mycobacteriophage D29 tail tube	Zhou B, Zhao Y, Li Z, Xiong X	REL	2026-12-16
+EMD-85082	Cryo-EM structure of Mycobacteriophage D29 connector	Zhou B, Zhao Y, Li Z, Xiong X	REL	2026-12-16
+EMD-90081	Cryo-EM structure of endogenous RNA polymerase complex from Salmonella enterica	Bryant OJ, Lea SM	REL	2026-12-16
+EMD-90084	Cryo-EM structure of initiation complex of endogenous RNA polymerase	Bryant OJ, Lea SM	REL	2026-12-16
+EMD-100916	Tomogram of FIB-milled Pseudomonas aeruginosa CdrA-dependent floccule	Smith OER, Wang Z, Bharat TAM	REL	2026-12-16
+EMD-47878	E.coli 70S ribosome bound to SLC15	Raskar T, Yeon SK, Dandan M, Fraser J, Seiple IB	REL	2026-12-16
+EMD-47900	Cryo-EM structure of avian secretory IgA-Fc/J chain	Schneider RM, Stadtmueller BM	REL	2026-12-16
+EMD-48352	Cryo-EM structure of the Portal Protein from Finegoldia magna phage Malenia	Harlington AH, Fechner MR, Hao N, Shearwin KE, Whelan F	REL	2026-12-16
+EMD-48765	cryoEM structure of GluK2 ATD in the non-active state	Chang PZ, Nami T	REL	2026-12-16
+EMD-48917	Structure of PhiKZ Phage Split DNA Polymerase	Basu D, Corbett KD	REL	2026-12-16
+EMD-56354	Human Adenovirus C5 - E1 capsides	Marabini R, SanMartin C, Gallardo J, Martinez M	REL	2026-12-16
+EMD-56372	Human Adenovirus C2 - E0 capsides	Marabini R, SanMartin C, Gallardo J, Martinez M	REL	2026-12-16
+EMD-56687	UL9 dimer from HSV-1 in absence of oriS	Cunill-Subiranas P, Kummer E	REL	2026-12-16
+EMD-56689	UL9-ICP8 complex from HSV-1 bound to oriS*	Cunill-Subiranas P, Kummer E	REL	2026-12-16
+EMD-56776	UL9 dimer from HSV-1 in absence of oriS - consensus map	Cunill-Subiranas P, Kummer E	REL	2026-12-16
+EMD-56777	UL9 dimer from HSV-1 in absence of oriS - local map 1	Cunill-Subiranas P, Kummer E	REL	2026-12-16
+EMD-56806	UL9-ICP8 complex from HSV-1 bound to oriS* - consensus map	Cunill-Subiranas P, Kummer E	REL	2026-12-16
+EMD-56807	UL9-ICP8 complex from HSV-1 bound to oriS* - local map 1	Cunill-Subiranas P, Kummer E	REL	2026-12-16
+EMD-56808	UL9-ICP8 complex from HSV-1 bound to oriS* - local map 2	Cunill-Subiranas P, Kummer E	REL	2026-12-16
+EMD-56809	UL9-ICP8 complex from HSV-1 bound to oriS* - local map 3	Cunill-Subiranas P, Kummer E	REL	2026-12-16
+EMD-56810	UL9-ICP8 complex from HSV-1 bound to oriS* - local map 4	Cunill-Subiranas P, Kummer E	REL	2026-12-16
+EMD-57274	Escherichia coli EDL933 T6SS effector RhsE	Martinkus J, Jurenas D, Fronzes R	REL	2026-12-16
+EMD-58491	80S ribosome from Fap7-depleted yeast (platform-containing class, composite map)	Bonnettaz B, Vayssieres M, Leulliot N	REL	2026-12-16
+EMD-58492	80S ribosome from Fap7-depleted yeast (platform-lacking class, composite map)	Bonnettaz B, Vayssieres M, Leulliot N	REL	2026-12-16
+EMD-58496	Free small ribosomal subunit from the E. coli ybeY deletion mutant (mature-like class, body)	Bonnettaz B, Leulliot N, Smirnov A	REL	2026-12-16
+EMD-58497	70S ribosome from WT E. coli (consensus map)	Bonnettaz B, Leulliot N, Smirnov A	REL	2026-12-16
+EMD-58498	70S ribosome from the E. coli ybeY deletion mutant	Bonnettaz B, Leulliot N, Smirnov A	REL	2026-12-16
+EMD-58521	Sinapis alba 70S ribosome (cS22-RRM2 focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58523	Sinapis alba 70S ribosome (uL10 and bL11 focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58524	Sinapis alba 70S ribosome (uL1 stalk focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58526	Sinapis alba 70S ribosome (bS1c focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58527	Sinapis alba 70S ribosome (50S region 5 focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58528	Sinapis alba 70S ribosome (50S region 4 focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58541	Synechocystis sp. PCC 6803 70S ribosome in non-translating state bound to EF-Tu (30S focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58542	Synechocystis sp. PCC 6803 70S ribosome in translating state bound to EF-Tu (50S focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58543	Synechocystis sp. PCC 6803 70S ribosome in translating state bound to EF-Tu (30S focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58544	Synechocystis sp. PCC 6803 70S ribosome in translating state bound to A-, P- and E-site tRNAs (50S focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58545	Synechocystis sp. PCC 6803 70S ribosome in translating state bound to A-, P- and E-site tRNAs (30S focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58547	Synechocystis sp. PCC 6803 70S ribosome (uL10 and bL11 focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58558	Synechocystis sp. PCC 6803 70S ribosome (30S shoulder focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58559	Synechocystis sp. PCC 6803 70S ribosome (30S head focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58560	Synechocystis sp. PCC 6803 70S ribosome (50S focused reconstruction)	Webster MW	REL	2026-12-16
+EMD-58656	Synechocystis sp. PCC 6803 70S ribosome in translating state bound to EF-Tu	Webster MW	REL	2026-12-16
+EMD-58669	Chloroplast 70S ribosome (Sinapis alba)	Webster MW	REL	2026-12-16
+EMD-58964	CdrA N-terminus 438-989	Smith OER, Boehning J, Bharat TAM	REL	2026-12-16
+EMD-64796	Cryo-EM structure of Bombyx mori acetylcholinesterase II	Wang H, Li JD, Zhang X, Zhan WQ, Sun L	REL	2026-12-16
+EMD-70074	Cryo-EM structure of the E. coli HtpG N-terminal and middle domain dimer in complex with AMPPNP	Jiang L, Ye Q, Boyenle ID, Liu Y	REL	2026-12-16
+EMD-70075	Cryo-EM structure of the cyanobacterial HtpG N-terminal and middle domain dimer in complex with AMPPNP in a semi-closed state	Jiang L, Ye Q, Boyenle ID, Liu Y	REL	2026-12-16
+EMD-70639	ADAR2_E488Q bound to dsRNA sequence derived from human GLI1 gene, including dsRBD1 of the auxiliary monomer	Matthews MM, Wolf M	REL	2026-12-16
+EMD-71117	Mouse Liver NDUFS4 Knockout Open Supercomplex I +III2 with assembly factor NDUFAF2 Membrane Arm	Ayala-Hernandez MA, Letts JL, Padavannil A	REL	2026-12-16
+EMD-71940	Native metabotropic glutamate receptor from mouse brain, ACC state R2R2 homodimer in complex with native GoA heterotrimer	Wright NJ, Roth BL	REL	2026-12-16
+EMD-74312	Yeast stable-intron complex spliceosome, state I, core refinement	Li GW, Wilkinson ME, Bartel DP	REL	2026-12-16
+EMD-74313	Yeast stable-intron complex spliceosome, state II, core refinement	Li GW, Wilkinson ME, Bartel DP	REL	2026-12-16
+EMD-74315	Yeast stable-intron complex spliceosome, focussed refinement on SF3b	Li GW, Wilkinson ME, Bartel DP	REL	2026-12-16
+EMD-75515	Rubisco MITH1 complex	Bouvette J, Ergun SL, Jonikas MC	REL	2026-12-16
+EMD-78303	Yeast stable-intron complex spliceosome with ECM33 intron, state I-like, core refinement	Li GW, Wilkinson ME, Bartel DP	REL	2026-12-16
+EMD-78304	Yeast stable-intron complex spliceosome with ECM33 intron, state II-like, core refinement	Li GW, Wilkinson ME, Bartel DP	REL	2026-12-16
+EMD-78305	Yeast stable-intron complex spliceosome with ECM33 intron, focussed refinement on SF3b	Li GW, Wilkinson ME, Bartel DP	REL	2026-12-16
+EMD-78393	Cryo-EM structure of the hovlinc ribozyme in complex with Fab BL3-6 at 4.5 A global resolution	Disare M, Gonia DP, Fuller JR, Brink AN, Piccirilli JA	REL	2026-12-16
+EMD-78394	Cryo-EM structure of the inactive G38A mutant hovlinc ribozyme in complex with Fab BL3-6 at 3.7 A global resolution	Disare M, Gonia DP, Fuller JR, Brink AN, Piccirilli JA	REL	2026-12-16
+EMD-78570	Dimer of hovlinc ribozyme complex with Fab BL3-6	Disare MT, Fuller JR, Brink AN, Gonia DP, Piccirilli JA	REL	2026-12-16
+EMD-78571	Active hovlinc ribozyme with BL3-6 Fab chaperone (preliminary)	Disare M, Fuller JR, Brink AN, Gonia DP, Piccirilli JA	REL	2026-12-16
